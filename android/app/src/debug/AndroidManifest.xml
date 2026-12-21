@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<manifest xmlns:android="http://schemas.android.com/apk/res/android">
+    <application>
+        <!-- Debug only: a fake player with the media session of a real Linus Tech Tips video, for emulator tests. -->
+        <activity android:name=".TestPlayer" android:exported="true" />
+    </application>
+</manifest>
